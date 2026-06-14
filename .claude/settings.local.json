@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import pydantic, pydantic_core; print\\(''''pydantic'''', pydantic.VERSION\\); print\\(''''pydantic_core'''', pydantic_core.__version__\\)\")",
+      "Bash(uv run:*)",
+      "Bash(grep -iE \"^pydantic_core|^pydantic$|^pytest_examples\")",
+      "Bash(.venv/Scripts/python.exe -c \"import pydantic, pydantic_core; print\\(''''IMPORT_OK'''', pydantic.VERSION\\)\")",
+      "Bash(UV_LOCK_TIMEOUT=600 uv sync --no-progress)",
+      "Bash(.venv/Scripts/python.exe -c \"import pydantic, pydantic_core; print\\(''''IMPORT_OK'''', pydantic.VERSION, pydantic_core.__version__\\)\")"
+    ]
+  }
+}

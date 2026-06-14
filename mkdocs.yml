@@ -108,6 +108,7 @@ nav:
       - Configuration: concepts/config.md
       - Serialization: concepts/serialization.md
       - Validators: concepts/validators.md
+      - Validation Best Practices: concepts/validation_best_practices.md
       - Dataclasses: concepts/dataclasses.md
       - Forward Annotations: concepts/forward_annotations.md
       - Strict Mode: concepts/strict_mode.md
