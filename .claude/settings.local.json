@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find . -name mdext*)",
+      "Bash(pip install:*)"
+    ]
+  }
+}

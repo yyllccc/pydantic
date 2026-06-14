@@ -166,6 +166,7 @@ nav:
       - Queues: examples/queues.md
       - Databases: examples/orms.md
       - Custom Validators: examples/custom_validators.md
+      - Validation Best Practices: examples/validation_best_practices.md
       - Dynamic models: examples/dynamic_models.md
       - Agent libraries – Pydantic AI: examples/pydantic_ai.md
   - Error Messages:
